@@ -1,0 +1,204 @@
+ /* ==== GLOBAL STYLES ==== */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #222;
+  background-color: #fff;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+h1, h2, h3 {
+  color: #b71c1c; /* Samburu red */
+}
+
+/* ==== HEADER ==== */
+.main-header {
+  background-color: #fff;
+  border-bottom: 3px solid #b175cf;
+  padding: 10px 0;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  height: 60px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #222;
+  font-weight: 600;
+}
+
+.nav-links li a:hover {
+  color: #b71c1c;
+}
+
+/* ==== HERO SECTION ==== */
+.hero {
+  background-image: url('../images/hero.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 70vh;
+  position: relative;
+}
+
+.hero-overlay {
+  background-color: rgba(119, 104, 142, 0.5);
+  color: #fff;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+}
+
+.hero-buttons {
+  margin-top: 20px;
+}
+
+.btn-primary, .btn-secondary {
+  text-decoration: none;
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.btn-primary {
+  background-color: #b71c1c;
+  color: #fff;
+}
+
+.btn-secondary {
+  background-color: #fff;
+  color: #b71c1c;
+}
+
+/* ==== LEADERSHIP ==== */
+.leadership {
+  text-align: center;
+  padding: 60px 0;
+}
+
+.leaders {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.leader-card {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.leader-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* ==== SERVICES ==== */
+.services {
+  background-color: #fafafa;
+  padding: 60px 0;
+  text-align: center;
+}
+
+.service-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.service-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  width: 250px;
+  padding: 20px;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+}
+
+.service-card img {
+  height: 60px;
+}
+
+/* ==== PROJECTS ==== */
+.projects {
+  padding: 60px 0;
+}
+
+.project-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.project {
+  background-color: #f4f4f4;
+  padding: 20px;
+  border-left: 5px solid #b71c1c;
+}
+
+/* ==== FOOTER ==== */
+footer {
+  background-color: #222;
+  color: #fff;
+  padding: 40px 0;
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: start;
+  gap: 20px;
+}
+
+.footer-content a {
+  color: #b71c1c;
+  text-decoration: none;
+}
+
+.map img {
+  width: 200px;
+  border-radius: 10px;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 0.9em;
+  color: #ccc;
+}
